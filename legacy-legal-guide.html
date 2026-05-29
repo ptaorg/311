@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PTA適正化推進委員会 — 法令と証拠に基づくPTA適法化ガイド</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --primary-dark: #0f2460;
+            --accent: #dc2626;
+            --text: #1a1a2e;
+            --text-muted: #555;
+            --bg: #f8f9fc;
+            --white: #ffffff;
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Noto Sans JP', 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.8;
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg);
+        }
+
+        /* ── ヘッダー ── */
+        header {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+            color: white;
+            padding: 3rem 5%;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0 0 0.5rem;
+            font-family: 'Noto Serif JP', serif;
+            font-size: 2.2rem;
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+        header .tagline {
+            font-size: 1rem;
+            opacity: 0.85;
+            margin: 0;
+            letter-spacing: 0.5px;
+        }
+
+        /* ── リード文（ファーストビュー直下） ── */
+        .lead-section {
+            background: var(--white);
+            border-top: 4px solid var(--primary);
+            padding: 2.5rem 5%;
+        }
+        .lead-section .inner {
+            max-width: 860px;
+            margin: 0 auto;
+        }
+        .lead-section p {
+            font-size: 1.02rem;
+            line-height: 1.95;
+            margin: 0 0 1rem;
+        }
+        .lead-section p:last-child { margin-bottom: 0; }
+        .lead-section strong { color: var(--primary); }
+
+        /* ── メインコンテナ ── */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2.5rem 5%;
+        }
+
+        /* ── セクション共通 ── */
+        .section {
+            background: var(--white);
+            padding: 2rem 2.5rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+        .section h2 {
+            font-family: 'Noto Serif JP', serif;
+            color: var(--primary);
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+            font-size: 1.25rem;
+            letter-spacing: 0.5px;
+        }
+        .section-lead {
+            font-size: 0.97rem;
+            color: var(--text-muted);
+            margin-top: 1rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.85;
+        }
+
+        /* ── 法令ボックス ── */
+        .legal-box {
+            background-color: #f0f4ff;
+            border-left: 4px solid var(--primary);
+            padding: 1.2rem 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 6px 6px 0;
+        }
+        .legal-box h3 {
+            margin: 0 0 0.5rem;
+            color: #0f172a;
+            font-size: 1rem;
+            font-weight: 700;
+        }
+        .legal-box > p {
+            margin: 0 0 0.8rem;
+            font-size: 0.95rem;
+            color: #333;
+        }
+        .legal-text {
+            font-family: 'Noto Serif JP', serif;
+            background: #dce5f8;
+            padding: 0.8rem 1rem;
+            border-radius: 4px;
+            font-size: 0.88rem;
+            line-height: 1.75;
+            margin: 0;
+        }
+
+        /* ── 判例ボックス ── */
+        .precedent-box {
+            background-color: #fef2f2;
+            border-left: 4px solid var(--accent);
+            padding: 1.2rem 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 6px 6px 0;
+        }
+        .precedent-box h3 {
+            margin: 0 0 0.5rem;
+            color: #7f1d1d;
+            font-size: 1rem;
+            font-weight: 700;
+        }
+        .precedent-box p {
+            margin: 0.4rem 0;
+            font-size: 0.95rem;
+            line-height: 1.8;
+        }
+        .precedent-box a {
+            color: #b91c1c;
+            font-size: 0.9rem;
+            text-decoration: none;
+        }
+        .precedent-box a:hover { text-decoration: underline; }
+        .highlight {
+            font-weight: bold;
+            color: var(--accent);
+        }
+
+        /* ── グリッドカード ── */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        .card {
+            border: 1px solid #dde3f0;
+            padding: 1.5rem;
+            border-radius: 8px;
+            background: #fafbff;
+        }
+        .card h3 {
+            margin: 0 0 0.6rem;
+            font-size: 0.98rem;
+            color: var(--primary);
+        }
+        .card p {
+            font-size: 0.92rem;
+            margin: 0;
+            color: #444;
+            line-height: 1.75;
+        }
+
+        /* ── フッター ── */
+        footer {
+            background-color: #111827;
+            color: #d1d5db;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+            font-size: 0.88rem;
+            line-height: 1.7;
+        }
+        footer p { margin: 0.3rem 0; }
+
+        /* ── レスポンシブ ── */
+        @media (max-width: 640px) {
+            header h1 { font-size: 1.6rem; }
+            .section { padding: 1.5rem 1.2rem; }
+            .legal-box, .precedent-box { padding: 1rem 1.1rem; }
+            .lead-section { padding: 2rem 5%; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>PTA適正化推進委員会</h1>
+    <p class="tagline">法令と一次資料に基づき、全国のPTAの「適法化」を推進します。</p>
+</header>
+
+<!-- リード文 -->
+<div class="lead-section">
+    <div class="inner">
+        <p>PTAには、「みなし加入」「同意なき個人情報提供」「給与天引きによる会費徴収」など、長年の慣行として続けられてきた運用が今なお残っています。しかしこれらは、<strong>民法・個人情報保護法・地方公務員法などの法令に照らせば、違法または違法の疑いが強い行為</strong>です。</p>
+        <p>当委員会は、文部科学省や各都道府県・市区町村教育委員会の<strong>公式回答・公文書</strong>、正確な<strong>法令条文</strong>、そして<strong>実在する裁判所の判断</strong>のみを根拠として活動しています。「なんとなく問題だと思う」だけでは変わりません。一次資料と法的証拠を積み上げることが、適法化への唯一の道です。</p>
+        <p>このページでは、PTA問題の核心となる法令条文・行政の公式見解・裁判例を整理し、適法な運営への移行に向けた具体的な方向性をご案内します。<strong>教育委員会・学校管理職・PTA役員・保護者のすべての方</strong>にご一読いただきたい内容です。</p>
+    </div>
+</div>
+
+<div class="container">
+
+    <!-- セクション1：行政見解 -->
+    <div class="section">
+        <h2>行政の公式見解と適法化の現在地</h2>
+        <p class="section-lead">当委員会は全国の教育委員会への照会活動を通じて、「みなし加入は不適切」「個人情報の無断提供は違法の可能性」という法的見解を繰り返し確認しています。これは特定地域の例外ではなく、行政全体に通じる法的判断です。</p>
+        <p>令和7年（2025年）12月1日に発出された<strong>横浜市教育委員会通知（教委第1965号）</strong>はその代表例です。行政自身がPTAの不適切運用を認め、是正を求める通知を出したこの事実は、「慣例だから許される」という論理が行政の内部においても通用しなくなっていることを端的に示しています。</p>
+    </div>
+
+    <!-- セクション2：法的根拠 -->
+    <div class="section">
+        <h2>PTA問題の法的根拠：直接適用される条文</h2>
+        <p class="section-lead">「道義的に問題」ではなく、具体的にどの法律のどの条文が根拠となるかを示します。以下の3つは、PTAに関する法的議論で最も頻繁に適用される規定です。「慣例だから」「前例がないから」は、いずれも法的免責の理由になりません。</p>
+
+        <div class="legal-box">
+            <h3>1. みなし加入・オプトアウトの違法性</h3>
+            <p>PTAは任意団体であり、入会は双方の「合意」によって初めて成立します。退会届を出さない限り会員とする「自動加入」や「みなし加入」は、契約の基本原則（合意主義）に正面から反します。</p>
+            <div class="legal-text">
+                <strong>民法 第522条（契約の成立と方式）</strong><br>
+                1. 契約は、契約の内容を示してその締結を申し入れる意思表示（以下「申込み」という。）に対して相手方が承諾をしたときに成立する。
+            </div>
+        </div>
+
+        <div class="legal-box">
+            <h3>2. 教職員によるPTA業務への関与（職務専念義務違反）</h3>
+            <p>勤務時間中に教職員がPTAの会計事務・名簿作成・連絡業務を行うことは、法令上の特別な定めがある場合を除き禁止されています。「学校の協力だから構わない」という認識は、法令上誤りです。</p>
+            <div class="legal-text">
+                <strong>地方公務員法 第35条（職務に専念する義務）</strong><br>
+                職員は、法律又は条例に特別の定がある場合を除く外、その勤務時間及び職務上の注意力のすべてをその職責遂行のために用い、当該地方公共団体がなすべき責を有する職務にのみ従事しなければならない。
+            </div>
+        </div>
+
+        <div class="legal-box">
+            <h3>3. 学校によるPTAへの個人情報提供（第三者提供の禁止）</h3>
+            <p>学校（行政機関等）が保有する児童生徒・保護者の個人情報を、本人の同意なくPTAに提供することは、個人情報保護法上の明確な違反です。オプトアウト方式（「問題があれば申し出る」形式）では同意としては認められません。</p>
+            <div class="legal-text">
+                <strong>個人情報の保護に関する法律 第69条（利用及び提供の制限）</strong><br>
+                行政機関の長等は、法令に基づく場合を除き、利用目的以外の目的のために保有個人情報を自ら利用し、又は提供してはならない。
+            </div>
+        </div>
+    </div>
+
+    <!-- セクション3：判例 -->
+    <div class="section">
+        <h2>裁判所の判断：実在する判例が示すもの</h2>
+        <p class="section-lead">「前例がない」「実害はない」という反論は、裁判所では通用しません。以下の2件は、PTAをめぐる法廷の実際の判断を示す事例です。特に黙示の同意が認定された鹿児島地裁の判断は、なぜ「今すぐの適法化」が必要かを端的に示しています。</p>
+
+        <div class="precedent-box">
+            <h3>熊本PTA裁判（平成26年）</h3>
+            <p><strong>事件番号：</strong>熊本地方裁判所 平成26年(ワ)第351号</p>
+            <p><strong>概要：</strong>保護者がPTAに対し、同意書なしの強制加入・退会届の不受理等を訴え、会費返還を求めた事案。福岡高等裁判所での和解成立において「PTAは入退会自由な任意団体であることを十分に周知する」旨の条項が明記され、<span class="highlight">任意加入の原則が司法の場で確認</span>されました。</p>
+            <p><a href="https://zen-p.net/tp/p421.html" target="_blank">→ 参考リンク（判例解説）</a></p>
+        </div>
+
+        <div class="precedent-box">
+            <h3>鹿児島地裁 PTA会費天引き訴訟（令和5年〜）</h3>
+            <p><strong>概要：</strong>鹿児島県の公立高校教員が、同意なく給与からPTA会費を天引きされたとして返還を求めた事案。裁判所は、給与明細への記載等を通じて6年以上異議を唱えなかったことから「黙示の入会意思」を認定し、返還請求を棄却しました。</p>
+            <p><strong>この判例が示す教訓：</strong>天引き・自動引き落としなどの「既成事実」を放置すると、後から「同意があったもの（黙示の入会）」とみなされるリスクがあります。<span class="highlight">だからこそ、学校・教育委員会は速やかに明示的なオプトイン（書面による同意取得）への移行が必要</span>です。</p>
+            <p><a href="https://blog-minato-tora.com/pta-membership-fee-lawsuit/" target="_blank">→ 参考リンク（判例解説）</a></p>
+        </div>
+    </div>
+
+    <!-- セクション4：移行策 -->
+    <div class="section">
+        <h2>適法な運用への移行：具体的な代替手段</h2>
+        <p class="section-lead">不適切な慣行を是正するだけでなく、学校・保護者・PTAが適法かつ円滑に連携できる仕組みへ再構成することが適正化の本旨です。「廃止するだけ」では次の問題を生みます。</p>
+        <div class="grid">
+            <div class="card">
+                <h3>地方自治法に基づく「寄附採納」の活用</h3>
+                <p>PTAから学校への物品・資金提供は、地方自治法に基づく正規の「寄附採納」手続きを経ることで、会計の透明性と適法性を担保できます。不透明な資金移動は、学校側にとっても行政責任のリスクになります。</p>
+            </div>
+            <div class="card">
+                <h3>PTA業務のアウトソーシング</h3>
+                <p>教職員の職務専念義務（地公法35条）を遵守しつつ保護者負担も軽減するため、印刷・集金代行・行事運営等のPTA業務を外部業者へ委託する学校が増えています。費用以上のリスク軽減効果があります。</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 PTA適正化推進委員会 | 横浜市磯子区岡村8-17-5-301</p>
+    <p>「適正化」＝法令遵守に基づく「適法化」</p>
+</footer>
+
+</body>
+</html>

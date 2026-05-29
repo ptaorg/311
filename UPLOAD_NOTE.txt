@@ -1,0 +1,1 @@
+GitHub Pages用。リポジトリ直下にこのZIPの中身をすべて配置してください。教育委員会回答は board-responses.html に31団体分を掲載し、元データは assets/data/education-board-responses.xlsx に移動しています。
